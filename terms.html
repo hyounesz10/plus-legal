@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service - Voice Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=7">
+  <link rel="icon" type="image/png" sizes="32x32" href="/logo.png?v=2">
+  <link rel="shortcut icon" href="/logo.png?v=2">
+  <style>
+    .legal-hero {
+      position: relative;
+      padding: 140px 0 60px;
+      text-align: center;
+      overflow: hidden;
+    }
+    .legal-hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(245,166,35,0.12), transparent),
+        radial-gradient(ellipse 60% 40% at 80% 60%, rgba(255,107,53,0.06), transparent);
+      pointer-events: none;
+    }
+    .legal-hero h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 3rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--gold), var(--orange));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 12px;
+    }
+    .legal-hero .subtitle {
+      color: var(--text-secondary);
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+    }
+    .legal-hero .subtitle .dot {
+      width: 4px; height: 4px;
+      border-radius: 50%;
+      background: var(--gold);
+      opacity: 0.5;
+    }
+    .legal-nav {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 28px;
+    }
+    .legal-nav a {
+      padding: 8px 20px;
+      border-radius: 100px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    .legal-nav a.active {
+      background: var(--gradient-gold);
+      color: #000;
+    }
+    .legal-nav a:not(.active) {
+      background: var(--bg-card);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+    .legal-nav a:not(.active):hover {
+      border-color: var(--gold);
+      color: var(--text-primary);
+    }
+
+    .legal-content {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+    .legal-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      margin-bottom: 20px;
+      transition: var(--transition);
+    }
+    .legal-section:hover {
+      border-color: var(--border-light);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    }
+    .legal-section .section-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px; height: 28px;
+      border-radius: 8px;
+      background: var(--gradient-gold-soft);
+      color: var(--gold);
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .legal-section h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+    .legal-section p,
+    .legal-section li {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+    .legal-section ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 12px;
+    }
+    .legal-section ul li {
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 8px;
+    }
+    .legal-section ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      opacity: 0.6;
+    }
+
+    .legal-footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      padding: 32px 0;
+      border-top: 1px solid var(--border);
+    }
+    .legal-footer-links a {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    .legal-footer-links a:hover { color: var(--gold); }
+
+    @media (max-width: 640px) {
+      .legal-hero h1 { font-size: 2rem; }
+      .legal-section { padding: 24px 20px; }
+      .legal-nav { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="/" class="navbar-brand">
+      <img src="/logo.png" alt="Logo">
+      <span>Voice Manager</span>
+    </a>
+    <div class="navbar-links">
+      <a href="/">Home</a>
+      <a href="/dashboard">Dashboard</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="legal-hero">
+    <h1>Terms of Service</h1>
+    <div class="subtitle">
+      <span>Last updated: March 24, 2026</span>
+      <span class="dot"></span>
+      <span>Voice Manager</span>
+    </div>
+    <div class="legal-nav">
+      <a href="/terms.html" class="active">Terms of Service</a>
+      <a href="/privacy.html">Privacy Policy</a>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <div class="legal-content">
+    <div class="legal-section">
+      <div class="section-number">1</div>
+      <h2>Acceptance of Terms</h2>
+      <p>By inviting Voice Manager to your Discord server or accessing our website and dashboard, you agree to be bound by these Terms of Service. If you do not agree to any part of these terms, please discontinue use of the bot and its associated services immediately.</p>
+    </div>
+
+    <div class="legal-section">
+      <div class="section-number">2</div>
+      <h2>Description of Service</h2>
+      <p>Voice Manager is a Discord bot that provides temporary voice channel creation and management tools, including a web-based dashboard for server configuration. While we strive for consistent uptime, we do not guarantee uninterrupted availability of the service.</p>
+    </div>
+
+    <div class="legal-section">
+      <div class="section-number">3</div>
+      <h2>User Responsibilities</h2>
+      <p>By using Voice Manager, you agree to:</p>
+      <ul>
+        <li>Not abuse, spam, or deliberately overload the bot's features</li>
+        <li>Not attempt to exploit, reverse-engineer, or compromise the bot or its infrastructure</li>
+        <li>Comply with Discord's own Terms of Service and Community Guidelines</li>
+        <li>Use the bot only for its intended purpose of voice channel management</li>
+      </ul>
+    </div>
+
+    <div class="legal-section">
+      <div class="section-number">4</div>
+      <h2>Premium Subscriptions</h2>
+      <p>Premium features are offered on a paid subscription basis. By purchasing a subscription, you acknowledge that all sales are final unless otherwise required by applicable law. We reserve the right to revoke premium access if misuse or abuse is detected.</p>
+    </div>
+
+    <div class="legal-section">
+      <div class="section-number">5</div>
+      <h2>Termination</h2>
+      <p>We reserve the right to restrict, suspend, or permanently block any user or server from accessing Voice Manager at our sole discretion, particularly in cases of terms violations or breaches of Discord's Terms of Service.</p>
+    </div>
+
+    <div class="legal-section">
+      <div class="section-number">6</div>
+      <h2>Changes to Terms</h2>
+      <p>We may revise these Terms of Service at any time. Changes become effective immediately upon posting. Your continued use of Voice Manager after any modifications constitutes acceptance of the updated terms.</p>
+    </div>
+
+    <div class="legal-footer-links">
+      <a href="/">Home</a>
+      <a href="/terms.html">Terms of Service</a>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="https://discord.gg/JPTUxBADxh" target="_blank">Support Server</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Made by <a href="https://digitdojo.xyz" target="_blank">DigitDojo.xyz</a> &bull; <a href="https://discord.gg/JPTUxBADxh">Support Server</a></p>
+    </div>
+  </footer>
+</body>
+</html>

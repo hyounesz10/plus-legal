@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Voice Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=7">
+  <link rel="icon" type="image/png" sizes="32x32" href="/logo.png?v=2">
+  <link rel="shortcut icon" href="/logo.png?v=2">
+  <style>
+    .legal-hero {
+      position: relative;
+      padding: 140px 0 60px;
+      text-align: center;
+      overflow: hidden;
+    }
+    .legal-hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(245,166,35,0.12), transparent),
+        radial-gradient(ellipse 60% 40% at 80% 60%, rgba(255,107,53,0.06), transparent);
+      pointer-events: none;
+    }
+    .legal-hero h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 3rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--gold), var(--orange));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 12px;
+    }
+    .legal-hero .subtitle {
+      color: var(--text-secondary);
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+    }
+    .legal-hero .subtitle .dot {
+      width: 4px; height: 4px;
+      border-radius: 50%;
+      background: var(--gold);
+      opacity: 0.5;
+    }
+    .legal-nav {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 28px;
+    }
+    .legal-nav a {
+      padding: 8px 20px;
+      border-radius: 100px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    .legal-nav a.active {
+      background: var(--gradient-gold);
+      color: #000;
+    }
+    .legal-nav a:not(.active) {
+      background: var(--bg-card);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+    .legal-nav a:not(.active):hover {
+      border-color: var(--gold);
+      color: var(--text-primary);
+    }
+
+    .legal-content {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+    .legal-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      margin-bottom: 20px;
+      transition: var(--transition);
+    }
+    .legal-section:hover {
+      border-color: var(--border-light);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    }
+    .legal-section .section-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px; height: 40px;
+      border-radius: 10px;
+      background: var(--gradient-gold-soft);
+      font-size: 1.1rem;
+      margin-bottom: 14px;
+    }
+    .legal-section h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+    .legal-section p,
+    .legal-section li {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+    .legal-section ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 12px;
+    }
+    .legal-section ul li {
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 8px;
+    }
+    .legal-section ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      opacity: 0.6;
+    }
+    .data-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 6px;
+      background: var(--gradient-gold-soft);
+      color: var(--gold);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .legal-footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      padding: 32px 0;
+      border-top: 1px solid var(--border);
+    }
+    .legal-footer-links a {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    .legal-footer-links a:hover { color: var(--gold); }
+
+    @media (max-width: 640px) {
+      .legal-hero h1 { font-size: 2rem; }
+      .legal-section { padding: 24px 20px; }
+      .legal-nav { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="/" class="navbar-brand">
+      <img src="/logo.png" alt="Logo">
+      <span>Voice Manager</span>
+    </a>
+    <div class="navbar-links">
+      <a href="/">Home</a>
+      <a href="/dashboard">Dashboard</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="legal-hero">
+    <h1>Privacy Policy</h1>
+    <div class="subtitle">
+      <span>Last updated: June 10, 2026</span>
+      <span class="dot"></span>
+      <span>Voice Manager</span>
+    </div>
+    <div class="legal-nav">
+      <a href="/terms.html">Terms of Service</a>
+      <a href="/privacy.html" class="active">Privacy Policy</a>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <div class="legal-content">
+    <div class="legal-section">
+      <div class="section-icon">📋</div>
+      <h2>Information We Collect</h2>
+      <p>When you use Voice Manager, we may collect and store the following data:</p>
+      <ul>
+        <li><span class="data-badge">User Data</span><br>Your Discord User ID, username, and avatar URL — used to authenticate you on the web dashboard</li>
+        <li><span class="data-badge">Server Data</span><br>Server IDs, role IDs, channel IDs, and basic server metadata such as server name, icon, and approximate member count — required to configure the bot and power the homepage server listing</li>
+        <li><span class="data-badge">Preferences</span><br>Temporary voice channel settings, homepage listing preferences, and customization choices configured through the bot or dashboard</li>
+        <li><span class="data-badge">Automation Signals</span><br>Current member role state — processed only when required for configured automation such as voice access control and abuse-prevention features. We do not store logs of role changes.</li>
+      </ul>
+    </div>
+
+    <div class="legal-section">
+      <div class="section-icon">⚙️</div>
+      <h2>How We Use Your Information</h2>
+      <p>We use this information exclusively for the operation of Voice Manager, including:</p>
+      <ul>
+        <li>Creating and managing temporary voice channels and their permissions</li>
+        <li>Powering the web dashboard and server configuration features</li>
+        <li>Displaying your server on the website homepage when the homepage listing is enabled, including the normal server card or any custom public listing details you choose to configure</li>
+        <li>Evaluating current member role state for access control and bot safety checks</li>
+        <li>Verifying Premium subscription status for your server</li>
+        <li>Improving service reliability and performance</li>
+      </ul>
+    </div>
+
+    <div class="legal-section">
+      <div class="section-icon">🔒</div>
+      <h2>Data Sharing</h2>
+      <p>We do not sell or rent your data. We may disclose limited information to service providers that are necessary to operate Voice Manager, such as Discord for bot and login functionality and payment processors when you purchase Premium. If your homepage listing is enabled, selected server information may be displayed publicly on our website. The homepage listing toggle is enabled by default and can be turned off from the dashboard at any time. Your information is not used for advertising.</p>
+    </div>
+
+    <div class="legal-section">
+      <div class="section-icon">🗑️</div>
+      <h2>Data Retention & Deletion</h2>
+      <p>If you remove Voice Manager from your server, your server configurations are retained so they can be restored if you re-invite the bot. If you wish to have your data permanently deleted, please contact us through our <a href="https://discord.gg/JPTUxBADxh" style="color: var(--gold);">Support Server</a> and we will process your request promptly.</p>
+    </div>
+
+    <div class="legal-section">
+      <div class="section-icon">📬</div>
+      <h2>Contact Us</h2>
+      <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please join our <a href="https://discord.gg/JPTUxBADxh" style="color: var(--gold);">Support Server</a> and reach out to a team member.</p>
+    </div>
+
+    <div class="legal-footer-links">
+      <a href="/">Home</a>
+      <a href="/terms.html">Terms of Service</a>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="https://discord.gg/JPTUxBADxh" target="_blank">Support Server</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Made by <a href="https://digitdojo.xyz" target="_blank">DigitDojo.xyz</a> &bull; <a href="https://discord.gg/JPTUxBADxh">Support Server</a></p>
+    </div>
+  </footer>
+</body>
+</html>
